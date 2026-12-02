@@ -4,7 +4,7 @@ The ERP behind Daihatsu and BMW dealership workshops: appointments, workshop job
 
 [![Preview](preview.png)](https://cakkamidi.github.io/dealership-erp-mockup/)
 
-**[Open the live mockup](https://cakkamidi.github.io/dealership-erp-mockup/)** · [Full case study](https://cakkamidi.github.io/projects/dealership-erp.html)
+**[Open the interactive mockup](https://cakkamidi.github.io/dealership-erp-mockup/)**: drag, sort, tick and click through it · [Full case study](https://cakkamidi.github.io/projects/dealership-erp.html)
 
 ## What it shows
 - Stock movement classification
